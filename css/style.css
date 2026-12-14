@@ -10,7 +10,7 @@
     box-sizing: border-box;
     outline: none; border:none;
     text-decoration: none;
-    text-transform: capitalize;
+    text-transform: none;
     transition: all .2s linear;
     line-height: 1.5;
 }
@@ -100,6 +100,28 @@ header .follow a{
     font-size: 2.5rem;
     color:#fff;
     margin:0 .7rem;
+}
+header .follow a.gfg-icon {
+    font-size: 2rem;
+    font-weight: 700;
+    font-family: 'Roboto', sans-serif;
+    color: #fff;
+    vertical-align: middle;
+}
+
+header .follow a.gfg-icon:hover {
+    color: #2f8d46;
+}
+header .follow a.leetcode-icon {
+    font-size: 2rem;
+    font-weight: 700;
+    font-family: 'Roboto', sans-serif;
+    color: #fff;
+    vertical-align: middle;
+}
+
+header .follow a.leetcode-icon:hover {
+    color: #ffa116;
 }
 
 header .follow a:hover{
